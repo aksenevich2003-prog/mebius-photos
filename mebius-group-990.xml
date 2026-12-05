@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Ads formatVersion="3" target="Avito.ru">
+  <Ad>
+    <Id>mebius-math-group-20261205-01</Id>
+    <ContactPhone>79183679466</ContactPhone>
+    <ContactMethod>По телефону и в сообщениях</ContactMethod>
+    <ManagerName>Мёбиус</ManagerName>
+    <Region>Москва</Region>
+    <City>Москва</City>
+    <Address>Москва</Address>
+    <Category>Предложение услуг</Category>
+    <ServiceType>Обучение, курсы</ServiceType>
+    <ServiceSubtype>Предметы школы и вуза</ServiceSubtype>
+    <SubjectOrSpecialty>Математика</SubjectOrSpecialty>
+    <Place>Удалённо</Place>
+    <Format>Онлайн с преподавателем</Format>
+    <Classes>Групповые</Classes>
+    <TargetAudience>Ученики 5—7 классов</TargetAudience>
+    <Title>Математика онлайн в группе для 5–7 классов</Title>
+    <Description><![CDATA[Математика онлайн для учеников 5–7 классов. Занятие в группе — 990 ₽. Первое пробное бесплатно.
+
+Если ребёнок путается в дробях, процентах или уравнениях, напишите, на какой теме стало сложно. Можно также обратиться, если нужно подготовиться к ВПР или подтянуть оценки за четверть.
+
+Индивидуальные занятия — от 1 200 ₽ за урок в зависимости от количества занятий в пакете. Подскажите в сообщениях, в каком классе ребёнок и с чем нужна помощь. Подберём формат и обсудим время пробного.]]></Description>
+    <Price>990</Price>
+    <AdStatus>Free</AdStatus>
+    <Images>
+      <Image url="https://cdn.jsdelivr.net/gh/aksenevich2003-prog/mebius-photos@main/mebius-01.png" />
+    </Images>
+  </Ad>
+</Ads>
